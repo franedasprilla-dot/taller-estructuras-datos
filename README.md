@@ -54,6 +54,27 @@ Para verificar la versión: `python --version` (o `python3 --version`).
    python main.py --ejemplo
    ```
 
+## Cómo ejecutarlo en Visual Studio Code
+
+El proyecto ya trae la configuración de VS Code (carpeta `.vscode`), así que basta con abrirlo y pulsar `F5`.
+
+1. **Instalar Python 3** desde [python.org](https://www.python.org/downloads/). En Windows, marque la casilla **Add python.exe to PATH** en la primera pantalla del instalador.
+2. **Instalar [Visual Studio Code](https://code.visualstudio.com/)** y, dentro de él, la extensión **Python** de Microsoft. VS Code la sugiere apenas se abre el proyecto.
+3. **Descargar el proyecto**, de una de estas dos formas:
+   - En GitHub: botón **Code → Download ZIP** y descomprimir el archivo.
+   - En VS Code, si tiene Git instalado: `Ctrl+Shift+P` → **Git: Clone** → pegar `https://github.com/franedasprilla-dot/gestor-tareas-heap-avl.git` → elegir dónde guardarlo.
+4. En VS Code: **Archivo → Abrir carpeta…** y elegir la carpeta `gestor-tareas-heap-avl` (la que contiene `main.py`).
+5. Si VS Code lo pide, elegir el intérprete de Python. También se puede hacer con `Ctrl+Shift+P` → **Python: Select Interpreter**.
+6. Abrir el panel **Ejecutar y depurar** (`Ctrl+Shift+D`), elegir una configuración en la lista de arriba y pulsar `F5`:
+
+   | Configuración | Qué hace |
+   |---|---|
+   | **Ejecutar el gestor de tareas** | Abre la interfaz vacía |
+   | **Ejecutar con el ejemplo del enunciado** | Abre la interfaz con las tareas 101, 102 y 103 |
+   | **Correr las pruebas** | Ejecuta las 40 pruebas en la terminal |
+
+   Otra opción es abrir `main.py` y pulsar el botón ▶ de arriba a la derecha. Las pruebas también aparecen en el panel **Pruebas** (ícono de matraz).
+
 ## Cómo correr las pruebas
 
 Desde la carpeta del proyecto:
@@ -103,6 +124,7 @@ python -m unittest -v
 ```
 gestor-tareas-heap-avl/
 ├── main.py                  # Punto de entrada: abre la interfaz
+├── .vscode/                 # Configuración para ejecutar con F5 en Visual Studio Code
 ├── estructuras/             # Estructuras de datos (desde cero, sin heapq ni librerías)
 │   ├── monticulo.py         #   MonticuloMaximo: cola de prioridad indexada
 │   └── arbol_avl.py         #   ArbolAVL: inserción, búsqueda y eliminación con rotaciones
