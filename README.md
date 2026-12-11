@@ -35,7 +35,7 @@ Para verificar la versión: `python --version` (o `python3 --version`).
 1. **Descargar el proyecto**
 
    ```bash
-   git clone https://github.com/franedasprilla-dot/gestor-tareas-heap-avl.git
+   git clone https://github.com/feacdevelopment/gestor-tareas-heap-avl.git
    cd gestor-tareas-heap-avl
    ```
 
@@ -62,7 +62,7 @@ El proyecto ya trae la configuración de VS Code (carpeta `.vscode`), así que b
 2. **Instalar [Visual Studio Code](https://code.visualstudio.com/)** y, dentro de él, la extensión **Python** de Microsoft. VS Code la sugiere apenas se abre el proyecto.
 3. **Descargar el proyecto**, de una de estas dos formas:
    - En GitHub: botón **Code → Download ZIP** y descomprimir el archivo.
-   - En VS Code, si tiene Git instalado: `Ctrl+Shift+P` → **Git: Clone** → pegar `https://github.com/franedasprilla-dot/gestor-tareas-heap-avl.git` → elegir dónde guardarlo.
+   - En VS Code, si tiene Git instalado: `Ctrl+Shift+P` → **Git: Clone** → pegar `https://github.com/feacdevelopment/gestor-tareas-heap-avl.git` → elegir dónde guardarlo.
 4. En VS Code: **Archivo → Abrir carpeta…** y elegir la carpeta `gestor-tareas-heap-avl` (la que contiene `main.py`).
 5. Si VS Code lo pide, elegir el intérprete de Python. También se puede hacer con `Ctrl+Shift+P` → **Python: Select Interpreter**.
 6. Abrir el panel **Ejecutar y depurar** (`Ctrl+Shift+D`), elegir una configuración en la lista de arriba y pulsar `F5`:
